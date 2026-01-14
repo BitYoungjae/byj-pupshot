@@ -1,0 +1,27 @@
+{
+  "name": "byj-pupshot",
+  "version": "1.0.0",
+  "description": "Simple CLI to take screenshots with Puppeteer",
+  "main": "screenshot.js",
+  "bin": {
+    "byj-pupshot": "screenshot.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "puppeteer",
+    "screenshot",
+    "cli"
+  ],
+  "author": "bityoungjae <bityoungjae@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BitYoungjae/byj-pupshot.git"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer": "^24.35.0"
+  }
+}
